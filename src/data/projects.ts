@@ -86,11 +86,11 @@ export const projects: Project[] = [
     category: 'Robotics',
     venueBadge: 'IROS',
     period: '2023 – 2025',
-    paperUrl: '#',
+    paperUrl: 'https://doi.org/10.1109/IROS61738.2026.11776389',
     links: [
       {
         label: 'IROS',
-        url: '#',
+        url: 'https://doi.org/10.1109/IROS61738.2026.11776389',
         type: 'paper',
       },
     ],

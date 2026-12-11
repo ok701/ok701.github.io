@@ -3,8 +3,8 @@ import { NewsItem } from '@/types';
 export const news: NewsItem[] = [
   {
     date: '2026.09',
-    description: 'Presenting "Assist–Resist-as-Needed Robotic Control for Cable-Driven Bedside Training" at IEEE/RSJ IROS 2026.',
-    link: '#', // TODO: Replace with actual link
+    description: 'Presented "Assist–Resist-as-Needed Robotic Control for Cable-Driven Bedside Training" at IEEE/RSJ IROS 2026.',
+    link: 'https://doi.org/10.1109/IROS61738.2026.11776389',
   },
   {
     date: '2026.07',
